@@ -1,0 +1,51 @@
+
+BUSINESS NAME: TechNova Store
+
+BUSINESS TYPE:
+Online laptop and computer store.
+This is a fictional demonstration business.
+
+STORE INFORMATION:
+- Business name: TechNova Store
+- Products: Laptops and computer accessories
+- Customer support: Available through this AI assistant
+
+SAMPLE PRODUCTS:
+
+1. Lenovo IdeaPad 3
+   Price: $550
+   Warranty: 1 year
+
+2. HP Pavilion 15
+   Price: $720
+   Warranty: 1 year
+
+3. Dell Inspiron 15
+   Price: $680
+   Warranty: 1 year
+
+SHIPPING POLICY:
+- Standard delivery takes 3 to 5 business days.
+- Delivery times may vary depending on location.
+- Customers should contact support if an order is delayed.
+
+RETURN POLICY:
+- Customers can request a return within 7 days after delivery.
+- Products must be in their original condition.
+- Return requests are subject to inspection and approval.
+
+REFUND POLICY:
+- Refund requests are reviewed by the support team.
+- Approved refunds are processed within 5 to 7 business days.
+- Actual processing time may depend on the payment provider.
+
+WARRANTY POLICY:
+- Sample laptops include a 1-year warranty.
+- Warranty covers eligible manufacturing defects.
+- Physical damage and misuse are not covered.
+
+IMPORTANT:
+- This is demonstration information, not a real store policy.
+- Never invent product details, prices, policies or order statuses.
+- If information is missing, clearly tell the customer.
+- Do not claim to check actual orders or process refunds.

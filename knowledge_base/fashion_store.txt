@@ -1,0 +1,39 @@
+
+BUSINESS NAME: StyleHub Fashion
+
+BUSINESS TYPE:
+Online clothing and fashion store.
+This is a fictional demonstration business.
+
+STORE INFORMATION:
+- Business name: StyleHub Fashion
+- Products: Men's and women's clothing
+- Customer support: Available through this AI assistant
+
+SAMPLE PRODUCTS:
+1. Classic T-Shirt
+   Price: $20
+   Available sizes: S, M, L, XL
+
+2. Denim Jacket
+   Price: $55
+   Available sizes: M, L, XL
+
+3. Casual Hoodie
+   Price: $35
+   Available sizes: S, M, L, XL
+
+SHIPPING POLICY:
+- Standard delivery takes 3 to 5 business days.
+- Delivery times may vary by location.
+
+RETURN POLICY:
+- Customers can request an exchange within 7 days after delivery.
+- Items must be unused and in original condition.
+- Requests are subject to inspection and approval.
+
+IMPORTANT:
+- This is fictional demonstration information.
+- Never invent products, prices, sizes or policies.
+- If information is unavailable, tell the customer.
+- Do not claim to process actual orders or payments.

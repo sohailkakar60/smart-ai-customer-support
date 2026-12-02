@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111827">
+    <title>Smart Support | AI Customer Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-icon">S</div>
+            <div class="brand-copy"><strong>Smart Support</strong><span>AI Customer Assistant</span></div>
+            <button class="icon-btn mobile-close" id="close-sidebar" aria-label="Close sidebar">×</button>
+        </div>
+        <button class="new-chat-btn" id="new-chat-btn"><span>＋</span><span>New conversation</span></button>
+        <div class="sidebar-search"><span>⌕</span><input id="search-chats" type="search" placeholder="Search conversations..."></div>
+        <div class="sidebar-label">WORKSPACE</div>
+        <button class="nav-item active" id="assistant-nav"><span class="nav-icon">✦</span><span>AI Assistant</span></button>
+        <button class="nav-item" id="support-nav"><span class="nav-icon">◎</span><span>Support experience</span></button>
+        <div class="history-heading"><span class="sidebar-label">RECENT CONVERSATIONS</span></div>
+        <div class="chat-history" id="chat-history"><div class="history-empty">Your conversations will appear here.</div></div>
+        <div class="sidebar-bottom">
+            <div class="plan-card"><div class="plan-icon">✧</div><div><strong>Smart Support AI</strong><span id="sidebar-business-name">Business assistant</span></div></div>
+            <button class="profile-row" id="settings-btn"><div class="profile-avatar">S</div><div class="profile-copy"><strong>Workspace</strong><span>Assistant settings</span></div><span class="profile-settings">⚙</span></button>
+        </div>
+    </aside>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+    <main class="main-panel">
+        <header class="topbar">
+            <div class="topbar-left">
+                <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open sidebar">☰</button>
+                <div><h1>AI Customer Assistant</h1><p>Your intelligent business support companion</p></div>
+            </div>
+            <div class="topbar-right">
+                <label class="business-picker-label" for="business-select">Business</label>
+                <select id="business-select" class="business-select" aria-label="Select business" disabled>
+                    <option value="">Loading businesses...</option>
+                </select>
+                <div class="connection-status"><span class="status-dot"></span><span>AI Online</span></div>
+                <button class="icon-btn" id="theme-btn" title="Toggle theme" aria-label="Toggle theme">☾</button>
+                <button class="icon-btn" id="export-btn" title="Export conversation" aria-label="Export conversation">↓</button>
+            </div>
+        </header>
+        <section class="chat-area" id="chat-box">
+            <div class="welcome-screen" id="welcome-section">
+                <div class="welcome-badge"><span class="welcome-sparkle">✦</span> YOUR AI SUPPORT ASSISTANT</div>
+                <div class="welcome-logo">S</div>
+                <h2>How can we help your business today?</h2>
+                <p class="welcome-description">Ask questions, explore ideas, solve problems and get helpful answers from your AI-powered support assistant.</p>
+                <div class="prompt-grid">
+                    <button class="prompt-card" data-message="How can I improve customer satisfaction in my business?"><span class="prompt-icon purple">♡</span><strong>Customer experience</strong><span>Improve customer satisfaction</span></button>
+                    <button class="prompt-card" data-message="Help me write a professional response to a customer complaint."><span class="prompt-icon blue">✎</span><strong>Write a response</strong><span>Handle customer questions</span></button>
+                    <button class="prompt-card" data-message="Give me practical ideas to grow a small business."><span class="prompt-icon orange">↗</span><strong>Grow my business</strong><span>Discover useful business ideas</span></button>
+                    <button class="prompt-card" data-message="Explain how I can organize customer support efficiently."><span class="prompt-icon green">◇</span><strong>Business support</strong><span>Organize support workflows</span></button>
+                </div>
+            </div>
+        </section>
+        <footer class="composer-section">
+            <div class="composer-wrap">
+                <div class="composer-box">
+                    <textarea id="user-input" rows="1" maxlength="5000" placeholder="Ask Smart Support anything..." aria-label="Your message"></textarea>
+                    <div class="composer-bottom"><div class="composer-tools"><span class="composer-hint">↵ Enter to send · Shift + Enter for new line</span></div><button id="send-btn" class="send-btn" aria-label="Send message"><span>↑</span></button></div>
+                </div>
+                <p class="disclaimer">Smart Support AI can make mistakes. Verify important information.</p>
+            </div>
+        </footer>
+    </main>
+</div>
+<div class="modal-backdrop" id="settings-modal" hidden>
+    <div class="settings-modal">
+        <div class="modal-header"><div><h2>Settings</h2><p>Customize your chat experience.</p></div><button class="icon-btn" id="close-settings" aria-label="Close settings">×</button></div>
+        <div class="setting-row"><div><strong>Appearance</strong><span>Choose your preferred theme.</span></div><select id="theme-select"><option value="light">Light</option><option value="dark">Dark</option></select></div>
+        <div class="setting-row"><div><strong>Conversation history</strong><span>Clear all locally saved conversations.</span></div><button class="danger-btn" id="clear-history-btn">Clear all</button></div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
